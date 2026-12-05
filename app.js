@@ -239,7 +239,9 @@ function syncMotion() {
   const running = motionEnabled && !reducedMotion.matches && !document.hidden;
   document.documentElement.dataset.motion = running ? 'running' : 'paused';
   $('motion-toggle').setAttribute('aria-pressed', String(running));
-  $('motion-toggle').innerHTML = `ھەرىكەت <span aria-hidden="true">${running ? 'Ⅱ' : '▷'}</span>`;
+  const motionIcon = $('motion-toggle').querySelector('.motion-icon');
+  motionIcon.classList.toggle('ic-pause', running);
+  motionIcon.classList.toggle('ic-play', !running);
   $('motion-toggle').title = reducedMotion.matches ? 'سىستېمىدىكى ھەرىكەتنى ئازايتىش تەڭشىكىگە ئەمەل قىلىنىدۇ' : running ? 'زىننەت ھەرىكىتىنى توختىتىش' : 'زىننەت ھەرىكىتىنى داۋاملاشتۇرۇش';
 }
 $('motion-toggle').addEventListener('click', () => { if (reducedMotion.matches) { announce('سىستېمىڭىزدىكى ھەرىكەتنى ئازايتىش تەڭشىكى ئوچۇق.'); return; } motionEnabled = !motionEnabled; syncMotion(); });
