@@ -8,11 +8,7 @@ The interface, application, 2D export engine, almond/rosette/atlas-inspired SVG 
 
 ## ALKATIP Basma font
 
-The interface references the externally hosted ALKATIP Basma face through these requested URLs:
-
-- https://db.onlinewebfonts.com/t/3c16518f40da2fc2901f37666c0556a7.woff2
-- https://db.onlinewebfonts.com/t/3c16518f40da2fc2901f37666c0556a7.woff
-- https://db.onlinewebfonts.com/t/3c16518f40da2fc2901f37666c0556a7.ttf
+The interface imports the shared Uyghur Fonts stylesheets (https://uyghurcommunity.github.io/uyghur-fonts/alkatip-basma.css and noto-naskh-arabic.css). They reference the externally hosted ALKATIP Basma faces at db.onlinewebfonts.com, and Noto Naskh Arabic (SIL Open Font License 1.1, © The Noto Project Authors), served by the Uyghur Fonts site.
 
 Font rights belong to their respective owners. This repository does not include font binaries, assert ownership, or grant a font license. The application's MIT license does not apply to the remote font. Availability, access rules, and font licensing remain governed by the font owner and host. Local Arabic-capable fonts are used if these URLs cannot load.
 
