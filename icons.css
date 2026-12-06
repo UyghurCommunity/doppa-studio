@@ -1,0 +1,23 @@
+/* Uyghur UI icons (assets/icons, MIT, UyghurCommunity), drawn as CSS masks so they
+   take the current text colour. No arrow, emoji or symbol characters in the UI. */
+.ic{display:inline-block;flex:none;width:1em;height:1em;vertical-align:-.15em;background-color:currentColor;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+.ic-external-link{-webkit-mask-image:url(assets/icons/external-link.svg);mask-image:url(assets/icons/external-link.svg)}
+.ic-arrow-left{-webkit-mask-image:url(assets/icons/arrow-left.svg);mask-image:url(assets/icons/arrow-left.svg)}
+.ic-pause{-webkit-mask-image:url(assets/icons/pause.svg);mask-image:url(assets/icons/pause.svg)}
+.ic-play{-webkit-mask-image:url(assets/icons/play.svg);mask-image:url(assets/icons/play.svg)}
+.ic-undo{-webkit-mask-image:url(assets/icons/undo.svg);mask-image:url(assets/icons/undo.svg)}
+.ic-redo{-webkit-mask-image:url(assets/icons/redo.svg);mask-image:url(assets/icons/redo.svg)}
+.ic-lattice-window{-webkit-mask-image:url(assets/icons/lattice-window.svg);mask-image:url(assets/icons/lattice-window.svg)}
+.ic-image{-webkit-mask-image:url(assets/icons/image.svg);mask-image:url(assets/icons/image.svg)}
+.ic-star-eight{-webkit-mask-image:url(assets/icons/star-eight.svg);mask-image:url(assets/icons/star-eight.svg)}
+.ic-minus{-webkit-mask-image:url(assets/icons/minus.svg);mask-image:url(assets/icons/minus.svg)}
+.ic-plus{-webkit-mask-image:url(assets/icons/plus.svg);mask-image:url(assets/icons/plus.svg)}
+.ic-download{-webkit-mask-image:url(assets/icons/download.svg);mask-image:url(assets/icons/download.svg)}
+.ic-menu{-webkit-mask-image:url(assets/icons/menu.svg);mask-image:url(assets/icons/menu.svg)}
+.ext::after{content:"";display:inline-block;width:.95em;height:.95em;vertical-align:-.12em;margin-inline-start:.4em;background-color:currentColor;-webkit-mask:url(assets/icons/external-link.svg) center/contain no-repeat;mask:url(assets/icons/external-link.svg) center/contain no-repeat}
+/* Icon-only tool buttons keep their aria-label; the icon is a little larger than the label text. */
+.tool-actions .ic,#shuffle .ic,.more-exports summary .ic{width:17px;height:17px;vertical-align:0}
+.zoom-controls .ic{width:15px;height:15px;vertical-align:0}
+#motion-toggle{gap:.45em}
+.note-mark img{display:block;width:56px;height:56px}
+.preset-name i.ic{width:18px;height:18px}
