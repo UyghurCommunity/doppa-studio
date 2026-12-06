@@ -81,7 +81,7 @@ Serve this directory's root from the `main` branch. All application paths are re
 
 ## Typography and motion
 
-The `.alkatip-basma` helper sets `font-family: "ALKATIP Basma"`, `direction: rtl`, `unicode-bidi: embed`, and `line-height: 2.2`. Technical values are isolated or explicitly LTR. `style.css` loads the requested remote ALKATIP Basma font with `font-display: swap`, normal weight/style, and WOFF2/WOFF/TTF fallback URLs. Font binaries are not included or relicensed. If the external font host is unavailable, the interface uses local Arabic-capable fallback fonts. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The `.alkatip-basma` helper sets `font-family: "ALKATIP Basma"`, `direction: rtl`, `unicode-bidi: embed`, and `line-height: 2.2`. Technical values are isolated or explicitly LTR. `style.css` imports the shared [Uyghur Fonts](https://uyghurcommunity.github.io/uyghur-fonts/) stylesheets for ALKATIP Basma Regular and Bold, with the open-license Noto Naskh Arabic as the next fallback. Font binaries are not included or relicensed. If the external font host is unavailable, the interface uses local Arabic-capable fallback fonts. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Decorative motion starts paused until initialized, honors `prefers-reduced-motion`, pauses while the page is hidden, and has a visible pause/resume control. The design itself remains stationary while editing and exporting.
 
